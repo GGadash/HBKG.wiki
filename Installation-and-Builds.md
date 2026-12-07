@@ -24,13 +24,19 @@
 Download pre-built binaries from **[GitHub Releases](https://github.com/GGadash/HBKG/releases)**:
 
 ### Windows Portable Standalone ZIP (`HBKG_Studio_v2.0.0_Windows_x64_Portable.zip`)
-* **True zero-installation**: Extract anywhere (Desktop, Documents, USB drive) and run `hbkg.exe`.
+* **True zero-installation**: Right-click &rarr; **Extract All...** anywhere (Desktop, Documents, USB drive) and double-click **`hbkg.exe`**. *(Do not run from inside the ZIP preview window without extracting first.)*
 * **No admin rights required**: No UAC prompts or Windows Registry edits.
+* **SmartScreen notice**: If Windows shows *"Windows protected your PC"* for an un-signed open-source executable, click **More info &rarr; Run anyway**.
 * **Included files**: `hbkg.exe`, `flutter_windows.dll`, `sqlite3.dll`, plugin DLLs, `ffmpeg.exe`, `data/app.so`, `data/flutter_assets/`, sample `audio/` library (with `audio/LICENSE.md`), `README.md`, `LICENSE`, `DISCLAIMER.md`, and `THIRD_PARTY_NOTICES.md`.
 
 ### Android Universal APK (`HBKG_Studio_v2.0.0_Android_Release.apk`)
-* Universal fat APK bundling native binaries for `arm64-v8a`, `armeabi-v7a`, and `x86_64`.
-* Grant **Local Network / Wi-Fi**, **Bluetooth (BLE)**, **Location** (for optional GPS geotagging & Wi-Fi/BLE scan), and **Microphone / Camera** (for multimedia field annotations) when prompted.
+* Universal fat APK (Android 10+ / API 29+) bundling native binaries for `arm64-v8a`, `armeabi-v7a`, and `x86_64`.
+* **Direct Sideload Installation (Non-Play Store)**:
+  1. Download the `.apk` from GitHub Releases (or transfer it manually to your phone) and tap it in your browser or File Manager.
+  2. When prompted, allow **Install unknown apps** for that app.
+  3. If Android / Google Play Protect displays a warning about an unrecognized developer or unverified app, tap **More details &rarr; Install anyway**.
+  4. Grant **Local Network / Wi-Fi**, **Bluetooth (BLE)**, **Location** (for optional GPS geotagging & Wi-Fi/BLE scan), and **Microphone / Camera** (for multimedia field annotations) when prompted.
+  5. *Upgrading note:* If installing a newer APK signed with a different key (e.g. switching from a debug-signed build to a release keystore build), uninstall the older app once first.
 
 ---
 
