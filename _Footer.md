@@ -1,0 +1,2 @@
+---
+**HBKG Sound Level Meter Studio v2.0.0** · Copyright © 2026 **Gadash (Akila DJ)** · Licensed under the [MIT License](https://github.com/GGadash/HBKG/blob/main/LICENSE) · Independent third-party software (not affiliated with Hottinger Brüel & Kjær A/S) · Always verify compliance values on the physical SLM ([Disclaimer](https://github.com/GGadash/HBKG/blob/main/DISCLAIMER.md)) · ☕ [Support on Ko-Fi](https://ko-fi.com/s/06caf1c2f0)
